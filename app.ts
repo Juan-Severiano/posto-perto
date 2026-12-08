@@ -97,6 +97,14 @@ function cidadeMaisProxima(index: IndexJson, lat: number, lon: number): string {
   return melhor.nome;
 }
 
+// Como o preço fica perto da média da cidade: dá a cor da linha.
+function faixaDePreco(media: number | undefined, preco: number): string {
+  if (media === undefined) return 'medio';
+  if (media - preco >= 0.005) return 'barato';
+  if (preco - media >= 0.05) return 'caro';
+  return 'medio';
+}
+
 function paraPostoVigia(index: IndexJson, p: PostoJson, km: number): PostoVigia {
   return {
     id: p.id,
@@ -161,7 +169,9 @@ const sources: Sources = {
         : a.preco.v - b.preco.v || a.km - b.km);
     const menor = dentro.reduce<number | null>((m, x) => (m === null || x.preco.v < m ? x.preco.v : m), null);
 
-    const postosSaida = dentro.map((x) => ({
+    const postosSaida = dentro.map((x, i) => ({
+      posicao: i + 1,
+      faixa: faixaDePreco(mediaDaCidade(index, x.p.cidade, comb), x.preco.v),
       id: x.p.id,
       nome: x.p.nome,
       bandeira: x.p.bandeira,
@@ -174,6 +184,7 @@ const sources: Sources = {
       precoTexto: fmtPreco(x.preco.v),
       distanciaTexto: fmtDistancia(x.km),
       abaixoMediaTexto: abaixoDaMedia(mediaDaCidade(index, x.p.cidade, comb), x.preco.v),
+      economiza: (mediaDaCidade(index, x.p.cidade, comb) ?? 0) - x.preco.v >= 0.005,
       maisBarato: menor !== null && x.preco.v === menor && dentro.filter((y) => y.preco.v === menor).indexOf(x) === 0,
       noMapa: NO_MAPA.has(x.p.qualidade),
       acessivel: `${x.p.nome}, ${x.p.bandeira}, a ${fmtDistancia(x.km)}, ${ROTULO[comb] ?? comb} ${fmtPreco(x.preco.v)}`,

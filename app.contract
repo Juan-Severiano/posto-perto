@@ -28,6 +28,9 @@ shape Posto
   precoTexto: string
   distanciaTexto: string
   abaixoMediaTexto: string
+  economiza: bool
+  posicao: number
+  faixa: string
   maisBarato: bool
   noMapa: bool
   acessivel: string
@@ -114,6 +117,9 @@ component App
   mutation cercaAdicionada as shape Geofence
   mutation cercado as shape Vigia then avisarCerca
   derive marcadores = perto.postos.filter(p => p.noMapa).slice(0, 6).map(p => MapMarker(id=p.id, latitude=p.lat, longitude=p.lon, title=some(p.nome), badge=some(MapBadge(label=p.precoTexto, backgroundColor=none, color=none, borderColor=none, selected=none)), zIndex=some(p.maisBarato ? 100 : 1)))
+  derive selNome = perto.postos.filter(p => p.id == selecionado).map(p => p.nome).join("")
+  derive selDetalhe = perto.postos.filter(p => p.id == selecionado).map(p => `${p.bandeira} · ${p.distanciaTexto}`).join("")
+  derive selPreco = perto.postos.filter(p => p.id == selecionado).map(p => p.precoTexto).join("")
   derive favoritosPerto = perto.postos.filter(p => favoritos.includes(p.id))
   derive faltam = (current(cercasDesejadas) and current(cercasAtivas)) ? cercasDesejadas.filter(c => cercasAtivas.filter(a => a.name == c.name).length == 0) : []
   derive sobram = (current(cercasDesejadas) and current(cercasAtivas)) ? cercasAtivas.filter(a => cercasDesejadas.filter(c => c.name == a.name).length == 0) : []
@@ -122,6 +128,9 @@ component App
 
   action pickFuel(c: string)
     combustivel = c
+    haptic("selection")
+  action alternarOrdem
+    ordem = ordem == "preco" ? "distancia" : "preco"
     haptic("selection")
   action pickOrdem(o: string)
     ordem = o
@@ -202,6 +211,7 @@ component App
     favoritos = favoritos.includes(id) ? favoritos.filter(f => f != id) : favoritos.concat([id])
   action selecionar(id: string)
     selecionado = id
+    haptic("selection")
   action moveu(c: MapCamera)
     zoom = c.zoom
   action recarregar
@@ -222,7 +232,13 @@ component App
               column navigationKey=`${e.id}` navigationScroll=(e.name == "posto" ? `detalhe-${e.params.id}` : `content-${e.id}`) position="absolute" inset=0 display="flex" flex-direction="column"
                 if e.name == "perto"
                   header display="flex" align-items="center" gap=8 padding="8px 16px"
-                    text (cidadeEscolhida == "" ? "Perto de você" : cidadeEscolhida) role="heading" aria-level=1 flex=1
+                    column flex=1 min-width=0 gap=2
+                      text (cidadeEscolhida == "" ? "Perto de você" : cidadeEscolhida) role="heading" aria-level=1
+                      if temLocal and current(perto)
+                        text `${perto.total} ${perto.total == 1 ? "posto" : "postos"} em ${raioKm} km · ${perto.semanaTexto}` font="-exact-subheadline" color="-exact-secondary-label" testId="subtitulo"
+                    if temLocal
+                      button press=alternarOrdem aria-label=(ordem == "preco" ? "Ordenar por distância" : "Ordenar por preço") testId="ordem"
+                        image (ordem == "preco" ? "symbol:sort" : "symbol:location")
                     button press=askLocation aria-label="Usar minha localização" testId="local"
                       image "symbol:location"
                   if temLocal
@@ -234,7 +250,7 @@ component App
                       button role="radio" aria-checked=(combustivel == "diesel_s10") press=pickFuel("diesel_s10") testId="comb-diesel" flex="1 1 7rem"
                         text "Diesel"
                   if not temLocal
-                    EmptyState(symbol="symbol:location", title="Onde você está?", message="Permita a localização ou escolha uma cidade.")
+                    EmptyState(symbol="symbol:location", title="Onde você está?", message="Ache o posto mais barato perto de você, com os preços que a ANP pesquisa toda semana.")
                       button press=askLocation buttonStyle="filled" testId="ask-location"
                         text "Usar minha localização"
                       link href=path("cidades") testId="open-cities" min-height="2.75rem" display="flex" align-items="center"
@@ -248,22 +264,35 @@ component App
                   else if perto.total == 0
                     EmptyState(symbol="symbol:search", title=`Nenhum posto pesquisado em ${raioKm} km`, message=perto.proximo)
                       if perto.proximoRaio > 0
-                        button press=aumentarRaio testId="aumentar-raio"
+                        button press=aumentarRaio buttonStyle="filled" testId="aumentar-raio"
                           text `Aumentar para ${perto.proximoRaio} km`
                   else
-                    list id=`content-${e.id}` appearance="auto" listStyle="inset-grouped" flex=1 min-height=0
+                    list id=`content-${e.id}` appearance="auto" listStyle="inset-grouped" flex=1 min-height=0 refresh=recarregar refreshing=(pending(perto) and current(perto))
                       section background-color="transparent"
                         if perto.temMelhor
-                          link href=path("posto", perto.melhorId) testId="melhor"
-                            SummaryCard(label=`Mais barato em ${raioKm} km`, value=perto.melhorPrecoTexto, detail=perto.melhorNome, progress=none, symbol=none)
-                          text perto.melhorTexto testId="melhor-texto" font="-exact-footnote" color="-exact-secondary-label"
+                          link href=path("posto", perto.melhorId) testId="melhor" display="flex" flex-direction="column" gap=6 padding=20 border-radius=24 background-color="-exact-system-green"
+                            row align-items="center" gap=6
+                              image "symbol:star-fill" aria-hidden=true color="white"
+                              text `Mais barato em ${raioKm} km` font="-exact-subheadline" font-weight=600 color="white"
+                            text perto.melhorPrecoTexto font="-exact-large-title" font-weight=800 font-variant-numeric="tabular-nums" color="white"
+                            text perto.melhorNome font="-exact-headline" color="white"
+                            text perto.melhorTexto testId="melhor-texto" font="-exact-footnote" color="white" opacity=0.85
                       section
+                        header
+                          text (ordem == "preco" ? "Do mais barato ao mais caro" : "Do mais perto ao mais longe")
                         for p in perto.postos key=p.id
-                          link href=path("posto", p.id) testId=`posto-${p.id}` aria-label=p.acessivel
-                            column flex=1 min-width=0 gap=2 padding-top=4 padding-bottom=4
-                              text p.nome
+                          link href=path("posto", p.id) testId=`posto-${p.id}` aria-label=p.acessivel gap=12 align-items="center"
+                            column width=40 height=40 border-radius=12 align-items="center" justify-content="center" flex-shrink=0 background-color=(p.faixa == "barato" ? "-exact-system-green" : (p.faixa == "caro" ? "-exact-system-red" : "-exact-system-orange")) aria-hidden=true
+                              text `${p.posicao}` font="-exact-headline" font-weight=700 color="white" font-variant-numeric="tabular-nums"
+                            column flex=1 min-width=0 gap=2 padding-top=6 padding-bottom=6
+                              row gap=6 align-items="center"
+                                if favoritos.includes(p.id)
+                                  image "symbol:star-fill" aria-hidden=true font="-exact-footnote" color="-exact-system-yellow"
+                                text p.nome font-weight=600
                               text `${p.bandeira} · ${p.distanciaTexto}` font="-exact-subheadline" color="-exact-secondary-label"
-                            text p.precoTexto font-variant-numeric="tabular-nums" testId=`preco-${p.id}`
+                            column align-items="flex-end" gap=2
+                              text p.precoTexto font="-exact-title3" font-weight=700 font-variant-numeric="tabular-nums" testId=`preco-${p.id}` color=(p.faixa == "barato" ? "-exact-system-green" : (p.faixa == "caro" ? "-exact-system-red" : "-exact-label"))
+                              text p.abaixoMediaTexto font="-exact-caption1" color="-exact-secondary-label"
                         footer
                           text `Fonte: ANP. Postos pesquisados de ${perto.semanaTexto}; o preço na bomba pode ter mudado.` testId="fonte"
                 else if e.name == "cidades"
@@ -273,11 +302,15 @@ component App
                     text "Escolher cidade" role="heading" aria-level=1 flex=1
                   list id=`content-${e.id}` appearance="auto" listStyle="inset-grouped" flex=1 min-height=0
                     section
+                      header
+                        text "Ceará"
                       for c in cidades key=c.id
                         button press=escolherCidade(c.id) testId=`cidade-${c.id}`
                           column flex=1 min-width=0 gap=2
                             text c.nome
-                            text `${c.postos} ${c.postos == 1 ? "posto" : "postos"} pesquisados` font="-exact-subheadline" color="-exact-secondary-label"
+                            text `${c.postos} ${c.postos == 1 ? "posto pesquisado" : "postos pesquisados"}` font="-exact-subheadline" color="-exact-secondary-label"
+                          if cidadeEscolhida == c.nome
+                            image "symbol:checkmark" aria-label="Escolhida"
                       footer
                         text "Só aparecem cidades com postos pesquisados pela ANP nesta semana."
                 else if e.name == "posto"
@@ -291,34 +324,37 @@ component App
                     column flex=1 min-height=0 position="relative"
                       exact-map testId="mapa" position="absolute" inset=0 width="100%" latitude=lat longitude=lon zoomLevel=zoom markers=marcadores selected=selecionado change=selecionar moveend=moveu aria-label="Mapa dos postos pesquisados perto de você"
                       if selecionado != ""
-                        link href=path("posto", selecionado) testId="mapa-cartao"
-                          text "Ver o posto selecionado"
+                        link href=path("posto", selecionado) testId="mapa-cartao" position="absolute" left=16 right=16 bottom=96 padding=16 border-radius=20 background-color="-exact-secondary-grouped-background" box-shadow="0 8px 24px rgba(0,0,0,0.18)" display="flex" align-items="center" gap=12
+                          column flex=1 min-width=0 gap=2
+                            text selNome font="-exact-headline"
+                            text selDetalhe font="-exact-subheadline" color="-exact-secondary-label"
+                          text selPreco font="-exact-title2" font-weight=800 font-variant-numeric="tabular-nums" color="-exact-system-green"
+                          image "symbol:forward-chevron" aria-hidden=true color="-exact-tertiary-label"
                 else if e.name == "alertas"
                   header display="flex" align-items="center" padding="8px 16px"
                     text "Alertas" role="heading" aria-level=1 flex=1
                   list id=`content-${e.id}` appearance="auto" listStyle="inset-grouped" flex=1 min-height=0
                     section
-                      if favoritosPerto.length == 0
-                        text "Nenhum favorito dentro do raio."
-                      for p in favoritosPerto key=p.id
-                        link href=path("posto", p.id) testId=`fav-${p.id}`
-                          text p.nome
-                          text p.precoTexto font-variant-numeric="tabular-nums"
-                      footer
-                        text "Favoritos: toque na estrela de um posto. Só aparecem os que estão dentro do raio."
-                    section
+                      header
+                        text "Ficar de olho"
                       row
+                        column width=32 height=32 border-radius=9 align-items="center" justify-content="center" flex-shrink=0 background-color="-exact-system-blue" aria-hidden=true
+                          image "symbol:calendar" color="white"
                         text "Semana nova: a mais barata perto de você" flex=1 min-width=0
                         input type="checkbox" switch checked=alertaSemana change=ligarSemana aria-label="Avisar quando sair semana nova" testId="al-semana"
                       row
+                        column width=32 height=32 border-radius=9 align-items="center" justify-content="center" flex-shrink=0 background-color="-exact-system-yellow" aria-hidden=true
+                          image "symbol:star" color="white"
                         text "Favorito que baixar o preço" flex=1 min-width=0
                         input type="checkbox" switch checked=alertaFavoritos change=ligarFavoritos aria-label="Avisar quando um favorito baixar" testId="al-favoritos"
                       if cerca.available
                         row
+                          column width=32 height=32 border-radius=9 align-items="center" justify-content="center" flex-shrink=0 background-color="-exact-system-green" aria-hidden=true
+                            image "symbol:location" color="white"
                           text "Quando eu passar perto de um posto barato" flex=1 min-width=0
                           input type="checkbox" switch checked=(alertaPerto and cerca.state != "denied") change=ligarPerto aria-label="Avisar quando eu passar perto de um posto barato" testId="al-perto"
                       footer
-                        text "Confere sozinho quando sai a pesquisa nova da ANP, e avisa só se a economia passar de R$ 0,10."
+                        text "O Posto Perto confere sozinho e só avisa quando a economia passa de R$ 0,10."
                     if avisos.available and avisos.state == "denied"
                       section
                         text "As notificações estão desligadas no aparelho." testId="al-sem-permissao"
@@ -329,6 +365,17 @@ component App
                         text "Sem a localização em segundo plano, o aviso de passar perto não funciona." testId="al-sem-sempre"
                         button press=abrirAjustes testId="al-ajustes-sempre"
                           text "Abrir Ajustes"
+                    section
+                      header
+                        text "Favoritos"
+                      for p in favoritosPerto key=p.id
+                        link href=path("posto", p.id) testId=`fav-${p.id}`
+                          column flex=1 min-width=0 gap=2
+                            text p.nome
+                            text `${p.bandeira} · ${p.distanciaTexto}` font="-exact-subheadline" color="-exact-secondary-label"
+                          text p.precoTexto font="-exact-headline" font-variant-numeric="tabular-nums"
+                      footer
+                        text (favoritosPerto.length == 0 ? "Toque na estrela de um posto para acompanhar o preço dele." : "Só aparecem os favoritos dentro do raio.")
       row role="tablist" testId="tabs"
         button role="tab" aria-controls="panel-perto" aria-selected=(nav.tab == "perto") press=pick("perto") testId="tab-perto" flex=1
           image "symbol:location"
@@ -351,40 +398,49 @@ component DetalhePosto
   resource d = loadStation(id, lat, lon, comb) as shape Detalhe else empty()
   action rota
     openURL(d.rotaUrl)
+  action favoritar
+    alternar()
+    haptic("success")
   view
     column flex=1 min-height=0 display="flex" flex-direction="column"
       header display="flex" align-items="center" justify-content="flex-end" padding="8px 16px"
-        button press=alternar aria-label=(favorito ? "Tirar dos favoritos" : "Guardar nos favoritos") testId="favorito"
+        button press=favoritar aria-label=(favorito ? "Tirar dos favoritos" : "Guardar nos favoritos") testId="favorito"
           image (favorito ? "symbol:star-fill" : "symbol:star")
-      if not current(d)
+      if failed(d)
+        EmptyState(symbol="symbol:alert", title="Não deu para carregar o posto", message="Confira a conexão e tente de novo.")
+      else if not current(d)
         progress aria-label="Carregando o posto" testId="carregando-posto"
       else if not d.encontrado
         EmptyState(symbol="symbol:search", title="Posto fora da pesquisa desta semana", message="A ANP não pesquisou este posto nesta semana.")
       else
         list id=`detalhe-${id}` appearance="auto" listStyle="inset-grouped" flex=1 min-height=0
+          section background-color="transparent"
+            column gap=6 padding=20 border-radius=24 background-color="-exact-system-blue"
+              text `${d.bandeira} · ${d.cidade}` font="-exact-subheadline" font-weight=600 color="white" opacity=0.85
+              text d.nome role="heading" aria-level=1 font="-exact-title2" font-weight=700 color="white"
+              text d.linhas.filter(l => l.principal).map(l => l.precoTexto).join("") font="-exact-large-title" font-weight=800 font-variant-numeric="tabular-nums" color="white"
+              text d.mediaTexto font="-exact-footnote" color="white" opacity=0.85
           section
-            text d.nome role="heading" aria-level=1 font-weight=600 font="-exact-headline"
-            row
-              text "Endereço"
-              text d.endereco flex=1 text-align="end" testId="endereco"
-            row
-              text "Cidade"
-              text d.cidade flex=1 text-align="end"
-            row
-              text "CNPJ"
-              text d.cnpjTexto flex=1 text-align="end" font="-exact-footnote"
-          section
+            header
+              text "Preços nesta semana"
             for l in d.linhas key=l.rotulo
               row
                 column flex=1 min-width=0 gap=2
                   text l.rotulo font-weight=(l.principal ? 600 : 400)
-                  text l.variacaoTexto font="-exact-footnote" color="-exact-secondary-label"
-                text l.precoTexto font-variant-numeric="tabular-nums"
-            footer
-              text d.mediaTexto
+                  text l.variacaoTexto font="-exact-footnote" color=(l.variacaoTexto.startsWith("caiu") ? "-exact-system-green" : "-exact-secondary-label")
+                text l.precoTexto font=(l.principal ? "-exact-title3" : "-exact-body") font-variant-numeric="tabular-nums"
           section
             row
               button press=rota buttonStyle="filled" testId="rota" flex=1
                 text "Como chegar"
+          section
+            header
+              text "Onde fica"
+            row
+              text "Endereço"
+              text d.endereco flex=1 text-align="end" testId="endereco"
+            row
+              text "CNPJ"
+              text d.cnpjTexto flex=1 text-align="end" font-variant-numeric="tabular-nums"
             footer
               text (d.avisoLocal == "" ? d.coletaTexto : `${d.avisoLocal}. ${d.coletaTexto}`) testId="coleta"
