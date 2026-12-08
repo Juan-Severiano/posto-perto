@@ -1,6 +1,7 @@
 import pathlib
 import sys
 import unittest
+from unittest import mock
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -138,6 +139,21 @@ class Localizar(unittest.TestCase):
         centros = {"juazeiro-do-norte-ce": g.Ponto(-7.21, -39.31, "city")}
         g.localizar(posto(), geo, {}, centros, {}, "2026-12-07")
         self.assertEqual(geo.chamadas["postos_perto"], 0)
+
+
+class OverpassIndisponivel(unittest.TestCase):
+    def test_mantem_endereco_e_nao_repete_consultas_falhas(self):
+        geo = g.NominatimGeocoder()
+        ponto = g.Ponto(-7.2, -39.3, "street")
+        with mock.patch.object(geo, "endereco", return_value=ponto), mock.patch.object(geo, "_pausa"), mock.patch.object(
+            g.urllib.request, "urlopen", side_effect=g.urllib.error.URLError("rede indisponível")
+        ) as abrir, mock.patch.object(g.sys, "stderr") as avisos:
+            resultado = g.localizar(posto(), geo, {}, {}, {}, "2026-12-08")
+            self.assertEqual([], geo.postos_perto("Outro Posto", ponto))
+        self.assertEqual((resultado["lat"], resultado["lon"]), (-7.2, -39.3))
+        self.assertEqual(resultado["qualidade"], "rua")
+        self.assertEqual(abrir.call_count, 1)
+        self.assertTrue(avisos.write.called)
 
 if __name__ == "__main__":
     unittest.main()

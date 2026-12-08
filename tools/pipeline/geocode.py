@@ -11,6 +11,7 @@ import hashlib
 import json
 import math
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -262,13 +263,22 @@ class NominatimGeocoder:
         return escolher_lugar([self._para_feature(i) for i in itens], texto, cidade, uf_nome, tipos)
 
     def postos_perto(self, nome: str, ponto: Ponto) -> list:
+        if getattr(self, "_overpass_indisponivel", False):
+            return []
         consulta = (f'[out:json][timeout:60];nwr["amenity"="fuel"]'
                     f"(around:{config.RAIO_BUSCA_OSM_M},{ponto.lat},{ponto.lon});out center tags;")
         self._pausa()
         req = urllib.request.Request(config.OVERPASS_URL, data=urllib.parse.urlencode({"data": consulta}).encode(),
                                      headers={"User-Agent": config.USER_AGENT})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            dados = json.loads(r.read().decode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                dados = json.loads(r.read().decode("utf-8"))
+        except (OSError, json.JSONDecodeError) as e:
+            # O Overpass só refina a coordenada do endereço; sua indisponibilidade
+            # não deve impedir a publicação de uma semana inteira de preços.
+            self._overpass_indisponivel = True
+            print(f"aviso: Overpass indisponível; mantendo coordenadas de endereço ({e})", file=sys.stderr)
+            return []
         saida = []
         for el in dados.get("elements", []):
             ponto = el if "lat" in el else el.get("center")
