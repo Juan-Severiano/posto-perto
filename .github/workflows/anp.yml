@@ -1,0 +1,93 @@
+name: Publicar preços da ANP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/anp.yml
+      - tools/pipeline/**
+      - docs/privacidade.html
+  schedule:
+    # 09:00 em Fortaleza (UTC-3). O pipeline só publica uma semana nova.
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Refazer a carga mesmo quando a semana já está publicada
+        type: boolean
+        default: false
+
+concurrency:
+  group: posto-perto-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    outputs:
+      mudou: ${{ steps.pipeline.outputs.mudou }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Testar o pipeline
+        run: python3 -m unittest discover -s tools/pipeline/tests
+      - name: Gerar os dados do Ceará
+        id: pipeline
+        shell: bash
+        run: |
+          args=(--uf CE --out out --cache-from https://juan-severiano.github.io/posto-perto/v1/)
+          # Uma alteração no pipeline ou na política deve atualizar o site
+          # mesmo quando os preços ainda pertencem à mesma semana.
+          if [[ "$GITHUB_EVENT_NAME" == "push" || "${{ inputs.force }}" == "true" ]]; then
+            args+=(--force)
+          fi
+          python3 tools/pipeline/run.py "${args[@]}"
+      - name: Validar o conteúdo antes de publicar
+        if: steps.pipeline.outputs.mudou == 'true'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path('out/v1')
+          index = json.loads((root / 'index.json').read_text(encoding='utf-8'))
+          assert index['versao'] == 1 and index['ufs'], 'índice vazio ou incompatível'
+          total = 0
+          for uf in index['ufs']:
+              shard = json.loads((root / uf['arquivo']).read_text(encoding='utf-8'))
+              assert shard['versao'] == 1 and shard['uf'] == uf['uf']
+              assert shard['semana'] == index['semana']
+              assert shard['postos'] and len(shard['postos']) == uf['postos']
+              total += len(shard['postos'])
+          assert total > 0, 'nenhum posto para publicar'
+          print(f"Semana {index['semana']['inicio']} a {index['semana']['fim']}: {total} postos")
+          PY
+          cat out/v1/relatorio.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Incluir a política de privacidade
+        if: steps.pipeline.outputs.mudou == 'true'
+        run: install -m 644 docs/privacidade.html out/privacidade.html
+      - name: Preparar artefato do Pages
+        if: steps.pipeline.outputs.mudou == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.mudou == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
