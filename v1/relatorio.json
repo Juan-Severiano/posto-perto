@@ -1,0 +1,164 @@
+{
+  "amostra": [
+    {
+      "cidade": "Icó",
+      "lat": -6.39932,
+      "lon": -38.85853,
+      "nome": "A . F. de Oliveira Junior",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Icó",
+      "lat": -6.40666,
+      "lon": -38.86495,
+      "nome": "Posto Avenida",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Fortaleza",
+      "lat": -3.73764,
+      "lon": -38.48302,
+      "nome": "Petro Super",
+      "qualidade": "endereco"
+    },
+    {
+      "cidade": "Limoeiro do Norte",
+      "lat": -5.13649,
+      "lon": -38.09458,
+      "nome": "Amora e Vasconcelos Comercio de Combustiveis",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Juazeiro do Norte",
+      "lat": -7.24781,
+      "lon": -39.31969,
+      "nome": "Via Oeste Prime Comercio de Combustiveis e Lubrificantes",
+      "qualidade": "bairro"
+    },
+    {
+      "cidade": "Canindé",
+      "lat": -4.35655,
+      "lon": -39.32544,
+      "nome": "J&j Comercio de Petroleo Ltda - Me.",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Juazeiro do Norte",
+      "lat": -7.2232,
+      "lon": -39.32204,
+      "nome": "Posto São Francisco",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Limoeiro do Norte",
+      "lat": -5.14556,
+      "lon": -38.09849,
+      "nome": "Vera Lucia Oliveira Silva Santiago",
+      "qualidade": "cidade"
+    },
+    {
+      "cidade": "Sobral",
+      "lat": -3.69143,
+      "lon": -40.36991,
+      "nome": "Master Posto Comercio de Combustiveis",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Fortaleza",
+      "lat": -3.76818,
+      "lon": -38.55232,
+      "nome": "Posto Nossa Senhora Aparecida",
+      "qualidade": "posto_osm"
+    },
+    {
+      "cidade": "Quixadá",
+      "lat": -4.97054,
+      "lon": -39.02506,
+      "nome": "Yudi Petroleo",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Caucaia",
+      "lat": -3.7773,
+      "lon": -38.62138,
+      "nome": "Posto Milenium",
+      "qualidade": "posto_osm"
+    },
+    {
+      "cidade": "Limoeiro do Norte",
+      "lat": -5.14556,
+      "lon": -38.09849,
+      "nome": "Imperial Comercio e Transporte de Combustivel",
+      "qualidade": "cidade"
+    },
+    {
+      "cidade": "Juazeiro do Norte",
+      "lat": -7.23955,
+      "lon": -39.31257,
+      "nome": "Auto Posto Juazeiro",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Caucaia",
+      "lat": -3.73345,
+      "lon": -38.64511,
+      "nome": "Pontes & Ladim Combustiveis Ltda - Epp.",
+      "qualidade": "cidade"
+    },
+    {
+      "cidade": "Sobral",
+      "lat": -3.68454,
+      "lon": -40.34368,
+      "nome": "Posto Sao Domingos",
+      "qualidade": "posto_osm"
+    },
+    {
+      "cidade": "Quixadá",
+      "lat": -4.97632,
+      "lon": -39.01614,
+      "nome": "Posto Monolitos",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Limoeiro do Norte",
+      "lat": -5.15644,
+      "lon": -38.10006,
+      "nome": "Imperial Comercio e Transporte de Combustivel",
+      "qualidade": "posto_osm"
+    },
+    {
+      "cidade": "Limoeiro do Norte",
+      "lat": -5.1435,
+      "lon": -38.09876,
+      "nome": "Comercial de Petroleo Sao Matheus Ltda.",
+      "qualidade": "rua"
+    },
+    {
+      "cidade": "Caucaia",
+      "lat": -3.70723,
+      "lon": -38.67007,
+      "nome": "Posto Rota do Sol 2",
+      "qualidade": "bairro"
+    }
+  ],
+  "descartes": {
+    "fora-das-ufs": 19306,
+    "produto-fora-do-escopo": 85
+  },
+  "geradoEm": "2026-12-08T17:32:25Z",
+  "linhas_lidas": 19922,
+  "pct_boa_qualidade": 32.41379310344828,
+  "postos_publicados": 145,
+  "qualidades": {
+    "bairro": 18,
+    "cidade": 14,
+    "endereco": 28,
+    "posto_osm": 19,
+    "rua": 66
+  },
+  "sem_coordenada": 0,
+  "semana": {
+    "fim": "2026-12-05",
+    "inicio": "2026-11-29"
+  }
+}

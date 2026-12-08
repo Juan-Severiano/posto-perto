@@ -1,0 +1,57 @@
+{
+  "caninde-ce": {
+    "lat": null,
+    "lon": null,
+    "tipo": null
+  },
+  "caucaia-ce": {
+    "lat": -3.733447,
+    "lon": -38.645106,
+    "tipo": "city"
+  },
+  "crateus-ce": {
+    "lat": -5.1782451,
+    "lon": -40.6696545,
+    "tipo": "city"
+  },
+  "fortaleza-ce": {
+    "lat": -3.7304512,
+    "lon": -38.5217989,
+    "tipo": "city"
+  },
+  "ico-ce": {
+    "lat": -6.4003992,
+    "lon": -38.8575946,
+    "tipo": "city"
+  },
+  "iguatu-ce": {
+    "lat": -6.361934,
+    "lon": -39.2972233,
+    "tipo": "city"
+  },
+  "itapipoca-ce": {
+    "lat": -3.482383,
+    "lon": -39.565561,
+    "tipo": "city"
+  },
+  "juazeiro-do-norte-ce": {
+    "lat": -7.2153453,
+    "lon": -39.3153336,
+    "tipo": "city"
+  },
+  "limoeiro-do-norte-ce": {
+    "lat": -5.1455607,
+    "lon": -38.0984936,
+    "tipo": "city"
+  },
+  "quixada-ce": {
+    "lat": -4.965481,
+    "lon": -39.010942,
+    "tipo": "city"
+  },
+  "sobral-ce": {
+    "lat": -3.683939,
+    "lon": -40.356254,
+    "tipo": "city"
+  }
+}

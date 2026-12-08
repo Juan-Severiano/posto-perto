@@ -1,0 +1,1307 @@
+{
+  "00236128000159": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3d3e5b04fa3ab0fe",
+    "lat": -7.2139,
+    "lon": -39.30131,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "00293343000191": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a0fd346b4c2fa3c9",
+    "lat": -7.22636,
+    "lon": -39.33302,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "00719023000150": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "964f20438f35324e",
+    "lat": -7.22303,
+    "lon": -39.31779,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "01405683000120": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f1f56f6c42abed43",
+    "lat": -3.73345,
+    "lon": -38.64511,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "01447072000144": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "9f6cebbbec59e01d",
+    "lat": -3.70774,
+    "lon": -38.57092,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "01914855000190": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ea206584cbbbab85",
+    "lat": -3.68732,
+    "lon": -40.34622,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "02150809000125": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "7cafbc0e361d1923",
+    "lat": -3.70447,
+    "lon": -38.58126,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "02333098000124": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a559bbda7be4ae17",
+    "lat": -3.76059,
+    "lon": -38.65731,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "02479591000157": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ccd845190a17b149",
+    "lat": -5.14556,
+    "lon": -38.09849,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "02486455000194": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "2e74d8caf7b70598",
+    "lat": -3.73384,
+    "lon": -38.50656,
+    "osm_id": "W612365192",
+    "qualidade": "posto_osm"
+  },
+  "02696818000388": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "30f6e61184e8fd79",
+    "lat": -3.8337,
+    "lon": -38.52149,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "02696818000973": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "34850202ee6d6e61",
+    "lat": -3.7812,
+    "lon": -38.516,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "02942401000196": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f2f18774891bd9bb",
+    "lat": -7.21164,
+    "lon": -39.29944,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "02947220000152": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "7d1ce5ab5a0df0b6",
+    "lat": -3.73345,
+    "lon": -38.64511,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "03101084000148": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "7f3f4871422cc8df",
+    "lat": -3.70723,
+    "lon": -38.67007,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "03225783000108": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4b37044dea9c297a",
+    "lat": -7.25683,
+    "lon": -39.31708,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "03225783000361": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "897d59209debd8fd",
+    "lat": -7.2232,
+    "lon": -39.32204,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "03312532000152": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4a0898a1aebd4a73",
+    "lat": -7.22636,
+    "lon": -39.33302,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "03462989000143": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ebc01abf00a66f25",
+    "lat": -7.21164,
+    "lon": -39.29944,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "03524403000128": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4004f19e34242f6c",
+    "lat": -3.80953,
+    "lon": -38.52293,
+    "osm_id": "W259920732",
+    "qualidade": "posto_osm"
+  },
+  "03551935000154": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bbb80ceb6fb7383f",
+    "lat": -3.69753,
+    "lon": -40.34515,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "03720675000101": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "944a0960ab1ede12",
+    "lat": -3.73764,
+    "lon": -38.48302,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "03929849000213": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3c28e351cf597119",
+    "lat": -6.36436,
+    "lon": -39.29567,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "04078953000123": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8d52a4157b72f6f9",
+    "lat": -3.75161,
+    "lon": -38.50182,
+    "osm_id": "W412869897",
+    "qualidade": "posto_osm"
+  },
+  "04196165000131": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "69d71d9024942ceb",
+    "lat": -3.76609,
+    "lon": -38.49657,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "04314770000240": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "cf605643b3819876",
+    "lat": -7.22636,
+    "lon": -39.33302,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04327828000100": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "df5c95d7da32b2d1",
+    "lat": -3.73772,
+    "lon": -38.64625,
+    "osm_id": "W477319702",
+    "qualidade": "posto_osm"
+  },
+  "04369988000111": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f558b6be3df8faee",
+    "lat": -4.35748,
+    "lon": -39.31232,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04369988000200": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3a6ada2daf6b3b84",
+    "lat": -4.35454,
+    "lon": -39.3221,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04369988000464": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "6fee7e341a5686b4",
+    "lat": -4.34919,
+    "lon": -39.30641,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04369988000898": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0f0a7fe28a42fc92",
+    "lat": -4.35243,
+    "lon": -39.30996,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04487745000188": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c068066e55a84c28",
+    "lat": -3.79884,
+    "lon": -38.47995,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "04931921000129": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "570c4ed3a84a86f6",
+    "lat": -6.40551,
+    "lon": -38.86148,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "04961676000100": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0da4db8f36bb7f7a",
+    "lat": -3.72523,
+    "lon": -38.48329,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "05024942000123": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f4c99981c3b295e5",
+    "lat": -6.34798,
+    "lon": -39.30667,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "05024942000204": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bc379fb3b72cb390",
+    "lat": -6.35364,
+    "lon": -39.30717,
+    "osm_id": "W593196277",
+    "qualidade": "posto_osm"
+  },
+  "05159709000158": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "6b1af6c5cc5243b8",
+    "lat": -4.97632,
+    "lon": -39.01614,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "05330700000168": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "87b0d2b00c509cc0",
+    "lat": -3.73345,
+    "lon": -38.64511,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "05352158000306": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "79ac07a0e344bf4a",
+    "lat": -3.78232,
+    "lon": -38.51666,
+    "osm_id": "W544235757",
+    "qualidade": "posto_osm"
+  },
+  "05368755000329": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ecd0a569e51f4441",
+    "lat": -6.40304,
+    "lon": -38.86076,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "05368755000400": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "39603918d07f0e08",
+    "lat": -6.40666,
+    "lon": -38.86495,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "05483270000114": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a487196cea6fd6b6",
+    "lat": -6.40396,
+    "lon": -38.85196,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "05613385000186": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ff7d14684d878b0d",
+    "lat": -3.72843,
+    "lon": -38.78185,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "05622375000107": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bcddd84814faab0f",
+    "lat": -5.14246,
+    "lon": -38.09809,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "05775567000153": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a656cfb2c1f92271",
+    "lat": -7.23378,
+    "lon": -39.32194,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "06352771000124": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ff6ce639cad168c2",
+    "lat": -3.74198,
+    "lon": -38.52288,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "06816300000120": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "1d211889ea80f0a9",
+    "lat": -3.84048,
+    "lon": -38.50092,
+    "osm_id": "W1109188060",
+    "qualidade": "posto_osm"
+  },
+  "07014764000428": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "765ae6d005b18873",
+    "lat": -6.36325,
+    "lon": -39.29595,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "07014764000509": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3ec9bb55e136e4ee",
+    "lat": -6.36193,
+    "lon": -39.29722,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "07053903000422": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "9aaae5a79bf4aabe",
+    "lat": -7.22636,
+    "lon": -39.33302,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07130954000168": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "147a982b229d2053",
+    "lat": -3.72653,
+    "lon": -38.76802,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "07204049000105": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d050c37014c452c5",
+    "lat": -3.69052,
+    "lon": -40.35552,
+    "osm_id": "W1121001219",
+    "qualidade": "posto_osm"
+  },
+  "07240641000324": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ffce61aaf5d6786b",
+    "lat": -3.73353,
+    "lon": -38.50588,
+    "osm_id": "W685720782",
+    "qualidade": "posto_osm"
+  },
+  "07240641000405": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "416c722188da0f2d",
+    "lat": -3.73077,
+    "lon": -38.50978,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "07240641000596": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "2b2ebef10f0e4553",
+    "lat": -3.74367,
+    "lon": -38.50918,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "07240641000839": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f81ae184b1c86e80",
+    "lat": -3.73954,
+    "lon": -38.47538,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "07240641001487": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "1fd37272476acdef",
+    "lat": -3.73372,
+    "lon": -38.48003,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07240641002882": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "db5d6bcd4dcf97a5",
+    "lat": -3.7494,
+    "lon": -38.49664,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07240641003188": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "51b04ccbd6545ed6",
+    "lat": -3.73541,
+    "lon": -38.51563,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07240641003269": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8e97d7114fd81742",
+    "lat": -3.83407,
+    "lon": -38.49009,
+    "osm_id": "N8196322992",
+    "qualidade": "posto_osm"
+  },
+  "07304199000190": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "361e0ee59c5d9d34",
+    "lat": -3.74057,
+    "lon": -38.48436,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "07356644000166": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0edfec8d6e983bdd",
+    "lat": -5.1435,
+    "lon": -38.09876,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07428286000150": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c12e7b491c4133da",
+    "lat": -3.67974,
+    "lon": -40.36349,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07624321000459": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f59d874aa0caa7cc",
+    "lat": -5.13649,
+    "lon": -38.09458,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07702402000187": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "97ddf0c0a170e057",
+    "lat": -7.22226,
+    "lon": -39.30351,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "07783848000426": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "b835cdc8d4fa68d7",
+    "lat": -5.19505,
+    "lon": -40.68152,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "07908577000145": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "caf5fea1a53eed81",
+    "lat": -3.76818,
+    "lon": -38.55232,
+    "osm_id": "W404573671",
+    "qualidade": "posto_osm"
+  },
+  "08077231000105": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "542c37287ff39a41",
+    "lat": -5.14127,
+    "lon": -38.09715,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "08090734000382": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "7d06452bcc842dc8",
+    "lat": -3.78481,
+    "lon": -38.48054,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "08286434000292": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c84ef3ef90a78615",
+    "lat": -3.83177,
+    "lon": -38.48753,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "08509229000168": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4b515842df32b0e0",
+    "lat": -3.79718,
+    "lon": -38.50002,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "08509458000182": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "b0e3554f1e09486e",
+    "lat": -3.83079,
+    "lon": -38.58697,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "08529918000134": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "2b2afa350e507f78",
+    "lat": -3.74203,
+    "lon": -38.56607,
+    "osm_id": "N13240494964",
+    "qualidade": "posto_osm"
+  },
+  "08775979000262": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bd9067484d1b80af",
+    "lat": -3.78631,
+    "lon": -40.61895,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "09324577000123": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "23dbe01a2df6b6dd",
+    "lat": -3.76537,
+    "lon": -38.57698,
+    "osm_id": "W1164016700",
+    "qualidade": "posto_osm"
+  },
+  "09327257000127": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bd5a459a9caa7a9f",
+    "lat": -6.36882,
+    "lon": -39.30647,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "09336183000195": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a8fec25d8df280a3",
+    "lat": -3.80224,
+    "lon": -38.52012,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "09411539000108": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "14441cc0f2987c1b",
+    "lat": -3.79287,
+    "lon": -38.69831,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "09443646000118": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "19a227c72f3510ec",
+    "lat": -5.17765,
+    "lon": -40.67689,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "10404912000425": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "07cb237baab24b9f",
+    "lat": -5.13406,
+    "lon": -38.08731,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "10404912000506": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "834f048bc6d9f9b2",
+    "lat": -5.14556,
+    "lon": -38.09849,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "10478691000510": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d3c4e8c052b5fc76",
+    "lat": -3.76406,
+    "lon": -38.55084,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "10482040000170": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "18a9230279f88968",
+    "lat": -3.7773,
+    "lon": -38.62138,
+    "osm_id": "N4477509351",
+    "qualidade": "posto_osm"
+  },
+  "10541988000311": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "e270777a833ee5cd",
+    "lat": -5.17678,
+    "lon": -40.6687,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "10600297000180": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "144dc3593e1e1573",
+    "lat": -3.73493,
+    "lon": -38.51934,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "10634083000124": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "fbe1e8c7cb1737af",
+    "lat": -3.8436,
+    "lon": -38.56549,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "10704108000119": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "929bd25b0ad548c6",
+    "lat": -3.74198,
+    "lon": -38.52288,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "10835567000131": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "069ea6d299bb231a",
+    "lat": -3.73345,
+    "lon": -38.64511,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "10862658000166": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a1e93baba8201f44",
+    "lat": -3.49627,
+    "lon": -39.57676,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "11535248000173": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "6a7c9cbb12e5b038",
+    "lat": -3.75206,
+    "lon": -38.50588,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "12215216000153": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4d16e02d1b0adf52",
+    "lat": -3.7356,
+    "lon": -38.61111,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "12350931000107": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8f12394b7de41698",
+    "lat": -6.37376,
+    "lon": -39.30725,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "13408058000110": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d32cacdb4c8f07e4",
+    "lat": -6.36193,
+    "lon": -39.29722,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "13408058000200": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d840ca01b3005609",
+    "lat": -6.3628,
+    "lon": -39.29909,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "15692375000137": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d60c3d06cdf4994c",
+    "lat": -3.73229,
+    "lon": -38.69168,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "15844086000106": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3006bf99c32f092e",
+    "lat": -3.76406,
+    "lon": -38.55084,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "17120954000130": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "253f001ff6543e2c",
+    "lat": -3.73345,
+    "lon": -38.64511,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "18314274000110": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "1fcdc36c6c282f84",
+    "lat": -3.8219,
+    "lon": -38.53507,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "18484953000138": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0ac7589c3fbf84c6",
+    "lat": -3.51155,
+    "lon": -39.58411,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "20212972000157": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "eeaadb601fd8ca3b",
+    "lat": -5.19505,
+    "lon": -40.68152,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "20801484000185": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "30c9df7752c21faa",
+    "lat": -7.24781,
+    "lon": -39.31969,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "20807906000391": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "9c22ffa7834cefef",
+    "lat": -4.36393,
+    "lon": -39.31497,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "20917923000110": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ada57da07e0f8072",
+    "lat": -3.7812,
+    "lon": -38.516,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "21691371000137": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "942fabd08242296c",
+    "lat": -3.48073,
+    "lon": -39.58007,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "21786390000147": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0859bdd53b852693",
+    "lat": -3.7727,
+    "lon": -38.57266,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "22258301000152": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "724f8c72e57602b6",
+    "lat": -6.4004,
+    "lon": -38.85759,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "22337553000177": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c4438cb55234e693",
+    "lat": -3.8436,
+    "lon": -38.56549,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "22614944000191": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "27188d5b32a7372f",
+    "lat": -3.50177,
+    "lon": -39.5815,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "22683751000192": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c6adb54b38443a77",
+    "lat": -4.35655,
+    "lon": -39.32544,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "22861042000150": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d5514d7f847ae092",
+    "lat": -5.15951,
+    "lon": -40.66464,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "23463268000165": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "9596ed0f0cf80cc3",
+    "lat": -3.49341,
+    "lon": -39.57685,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "23570062000134": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c4eae97573a47d59",
+    "lat": -3.73134,
+    "lon": -38.4834,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "24113139000100": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "29ad57235f565b8c",
+    "lat": -3.80293,
+    "lon": -38.52818,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "24873633000172": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "2feee0c4155340cc",
+    "lat": -3.48912,
+    "lon": -39.58219,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "25147076000256": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "706fa6082a6e850d",
+    "lat": -6.35025,
+    "lon": -39.32071,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "25280296000172": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "02352f05f8dbff7a",
+    "lat": -4.3567,
+    "lon": -39.31538,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "27037354000167": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "4d4a50be19e376fa",
+    "lat": -5.15756,
+    "lon": -38.09781,
+    "osm_id": "N8425467716",
+    "qualidade": "posto_osm"
+  },
+  "27590241000194": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0dede7c5ba0f1c36",
+    "lat": -5.15644,
+    "lon": -38.10006,
+    "osm_id": "N8516170666",
+    "qualidade": "posto_osm"
+  },
+  "27590241000275": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "123a9037b350b2e2",
+    "lat": -5.14556,
+    "lon": -38.09849,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "28335497000118": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8ac8216f7474e603",
+    "lat": -3.69143,
+    "lon": -40.36991,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "28375361000131": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "157abd3dfaec6ec0",
+    "lat": -4.97054,
+    "lon": -39.02506,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "28402938000157": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "288f20f4e7eb5d06",
+    "lat": -5.19505,
+    "lon": -40.68152,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "29300254000107": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "0957a2e38580089c",
+    "lat": -3.50528,
+    "lon": -39.57907,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "29589489000160": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "da30ba23724f4d6e",
+    "lat": -4.96588,
+    "lon": -39.00547,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "29589547000156": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "c4e7106cbc70088f",
+    "lat": -4.95531,
+    "lon": -39.00554,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "29590111000187": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "ff39b05fafcd5178",
+    "lat": -4.9668,
+    "lon": -39.02942,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "29846539000148": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8dafc8e2d140c3f3",
+    "lat": -3.48912,
+    "lon": -39.58219,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "30656266000158": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "a561aa34e2cbfb91",
+    "lat": -5.14556,
+    "lon": -38.09849,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "31124460000155": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "03c71cf745dcc49f",
+    "lat": -7.23955,
+    "lon": -39.31257,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "33656846000133": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "95d8ebb78d1bb5af",
+    "lat": -6.39932,
+    "lon": -38.85853,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "34460057000195": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "bb70420060bd16d2",
+    "lat": -6.4004,
+    "lon": -38.85759,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "35017201000186": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "22df9762cd60672f",
+    "lat": -4.35655,
+    "lon": -39.32544,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "35031996000187": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "23ba365bc2034343",
+    "lat": -3.77715,
+    "lon": -38.56714,
+    "osm_id": null,
+    "qualidade": "bairro"
+  },
+  "35075597000118": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "d4f2813d9e483e9f",
+    "lat": -3.73661,
+    "lon": -38.49284,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "35854257000195": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "55989ab84c295cf9",
+    "lat": -3.50099,
+    "lon": -39.5787,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "36081045000185": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "8de3432f2f4298e7",
+    "lat": -6.40803,
+    "lon": -38.85789,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "39493717000158": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "04141d7b7d0a2af9",
+    "lat": -3.7909,
+    "lon": -38.5176,
+    "osm_id": null,
+    "qualidade": "endereco"
+  },
+  "41405226000150": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "3538d184eb909572",
+    "lat": -5.19505,
+    "lon": -40.68152,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "41414822000104": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "6da1cdfdb59fd104",
+    "lat": -3.73864,
+    "lon": -38.58707,
+    "osm_id": "W424779819",
+    "qualidade": "posto_osm"
+  },
+  "41424276000346": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "adb4b0fd269a5760",
+    "lat": -4.96548,
+    "lon": -39.01094,
+    "osm_id": null,
+    "qualidade": "cidade"
+  },
+  "45292694000116": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "6e848ff7f11cb724",
+    "lat": -6.40255,
+    "lon": -38.86396,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "48793842000174": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "08cc4576d683dfc4",
+    "lat": -3.68941,
+    "lon": -40.34673,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "49298440000166": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "77b49050fa6b9620",
+    "lat": -7.23955,
+    "lon": -39.31257,
+    "osm_id": null,
+    "qualidade": "rua"
+  },
+  "69366128000170": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "2c2aa5b384320975",
+    "lat": -3.68454,
+    "lon": -40.34368,
+    "osm_id": "W1104190329",
+    "qualidade": "posto_osm"
+  },
+  "69714822000130": {
+    "em": "2026-12-07",
+    "fonte": "photon",
+    "hash": "f4aaf2b7f2769597",
+    "lat": -5.18343,
+    "lon": -40.6506,
+    "osm_id": "W1553937478",
+    "qualidade": "posto_osm"
+  }
+}

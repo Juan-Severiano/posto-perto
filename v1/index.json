@@ -1,0 +1,328 @@
+{
+  "fonte": {
+    "arquivo": "revendas_lpc_2026_11_29-2026_12_05.xlsx",
+    "nome": "ANP - Levantamento de Preços de Combustíveis",
+    "pagina": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
+  },
+  "geradoEm": "2026-12-08T17:32:25Z",
+  "semana": {
+    "fim": "2026-12-05",
+    "inicio": "2026-11-29"
+  },
+  "semanaAnterior": {
+    "fim": "2026-11-28",
+    "inicio": "2026-11-22"
+  },
+  "ufs": [
+    {
+      "arquivo": "uf/CE.json",
+      "bbox": [
+        -7.25683,
+        -40.68152,
+        -3.48073,
+        -38.08731
+      ],
+      "cidades": [
+        {
+          "contagens": {
+            "diesel_s10": 7,
+            "etanol": 7,
+            "gasolina": 8,
+            "gasolina_aditivada": 5
+          },
+          "id": "caninde-ce",
+          "lat": -4.35655,
+          "lon": -39.31517,
+          "medias": {
+            "diesel_s10": 7.39,
+            "etanol": 5.21,
+            "gasolina": 6.492,
+            "gasolina_aditivada": 6.576
+          },
+          "minimos": {
+            "diesel_s10": 6.99,
+            "etanol": 5.05,
+            "gasolina": 6.29,
+            "gasolina_aditivada": 6.51
+          },
+          "nome": "Canindé",
+          "postos": 8
+        },
+        {
+          "contagens": {
+            "diesel_s10": 13,
+            "etanol": 13,
+            "gasolina": 14,
+            "gasolina_aditivada": 12,
+            "gnv": 1
+          },
+          "id": "caucaia-ce",
+          "lat": -3.7356,
+          "lon": -38.67007,
+          "medias": {
+            "diesel_s10": 6.958,
+            "etanol": 4.838,
+            "gasolina": 6.636,
+            "gasolina_aditivada": 6.861,
+            "gnv": 5.55
+          },
+          "minimos": {
+            "diesel_s10": 6.74,
+            "etanol": 4.74,
+            "gasolina": 6.29,
+            "gasolina_aditivada": 6.59,
+            "gnv": 5.55
+          },
+          "nome": "Caucaia",
+          "postos": 14
+        },
+        {
+          "contagens": {
+            "diesel_s10": 7,
+            "diesel_s500": 6,
+            "etanol": 6,
+            "gasolina": 8,
+            "gasolina_aditivada": 7
+          },
+          "id": "crateus-ce",
+          "lat": -5.18924,
+          "lon": -40.6792,
+          "medias": {
+            "diesel_s10": 7.627,
+            "diesel_s500": 7.19,
+            "etanol": 5.805,
+            "gasolina": 6.323,
+            "gasolina_aditivada": 6.704
+          },
+          "minimos": {
+            "diesel_s10": 6.74,
+            "diesel_s500": 6.74,
+            "etanol": 5.3,
+            "gasolina": 5.74,
+            "gasolina_aditivada": 5.74
+          },
+          "nome": "Crateús",
+          "postos": 8
+        },
+        {
+          "contagens": {
+            "diesel_s10": 34,
+            "etanol": 46,
+            "gasolina": 44,
+            "gasolina_aditivada": 45,
+            "gnv": 6
+          },
+          "id": "fortaleza-ce",
+          "lat": -3.76406,
+          "lon": -38.516,
+          "medias": {
+            "diesel_s10": 7.059,
+            "etanol": 4.853,
+            "gasolina": 6.913,
+            "gasolina_aditivada": 7.07,
+            "gnv": 5.55
+          },
+          "minimos": {
+            "diesel_s10": 6.74,
+            "etanol": 4.64,
+            "gasolina": 6.77,
+            "gasolina_aditivada": 6.87,
+            "gnv": 5.55
+          },
+          "nome": "Fortaleza",
+          "postos": 47
+        },
+        {
+          "contagens": {
+            "diesel_s10": 5,
+            "diesel_s500": 3,
+            "etanol": 5,
+            "gasolina": 9,
+            "gasolina_aditivada": 5
+          },
+          "id": "ico-ce",
+          "lat": -6.40396,
+          "lon": -38.86076,
+          "medias": {
+            "diesel_s10": 7.948,
+            "diesel_s500": 7.99,
+            "etanol": 5.768,
+            "gasolina": 7.043,
+            "gasolina_aditivada": 7.07
+          },
+          "minimos": {
+            "diesel_s10": 7.78,
+            "diesel_s500": 7.99,
+            "etanol": 5.48,
+            "gasolina": 6.79,
+            "gasolina_aditivada": 6.89
+          },
+          "nome": "Icó",
+          "postos": 9
+        },
+        {
+          "contagens": {
+            "diesel_s10": 10,
+            "diesel_s500": 3,
+            "etanol": 4,
+            "gasolina": 10,
+            "gasolina_aditivada": 7
+          },
+          "id": "iguatu-ce",
+          "lat": -6.36303,
+          "lon": -39.30657,
+          "medias": {
+            "diesel_s10": 7.64,
+            "diesel_s500": 7.657,
+            "etanol": 5.09,
+            "gasolina": 7.1,
+            "gasolina_aditivada": 7.119
+          },
+          "minimos": {
+            "diesel_s10": 6.99,
+            "diesel_s500": 7.19,
+            "etanol": 4.99,
+            "gasolina": 6.99,
+            "gasolina_aditivada": 6.99
+          },
+          "nome": "Iguatu",
+          "postos": 10
+        },
+        {
+          "contagens": {
+            "diesel_s10": 8,
+            "etanol": 9,
+            "gasolina": 7,
+            "gasolina_aditivada": 9
+          },
+          "id": "itapipoca-ce",
+          "lat": -3.49627,
+          "lon": -39.58007,
+          "medias": {
+            "diesel_s10": 7.943,
+            "etanol": 5.582,
+            "gasolina": 7.187,
+            "gasolina_aditivada": 7.22
+          },
+          "minimos": {
+            "diesel_s10": 7.92,
+            "etanol": 5.49,
+            "gasolina": 7.18,
+            "gasolina_aditivada": 7.19
+          },
+          "nome": "Itapipoca",
+          "postos": 9
+        },
+        {
+          "contagens": {
+            "diesel_s10": 15,
+            "diesel_s500": 4,
+            "etanol": 12,
+            "gasolina": 15,
+            "gasolina_aditivada": 14
+          },
+          "id": "juazeiro-do-norte-ce",
+          "lat": -7.22636,
+          "lon": -39.31779,
+          "medias": {
+            "diesel_s10": 7.459,
+            "diesel_s500": 7.205,
+            "etanol": 5.085,
+            "gasolina": 6.336,
+            "gasolina_aditivada": 6.564
+          },
+          "minimos": {
+            "diesel_s10": 7.28,
+            "diesel_s500": 7.09,
+            "etanol": 4.69,
+            "gasolina": 6.3,
+            "gasolina_aditivada": 6.34
+          },
+          "nome": "Juazeiro do Norte",
+          "postos": 15
+        },
+        {
+          "contagens": {
+            "diesel_s10": 11,
+            "diesel_s500": 3,
+            "etanol": 10,
+            "gasolina": 11,
+            "gasolina_aditivada": 9
+          },
+          "id": "limoeiro-do-norte-ce",
+          "lat": -5.14246,
+          "lon": -38.09781,
+          "medias": {
+            "diesel_s10": 7.658,
+            "diesel_s500": 7.757,
+            "etanol": 5.396,
+            "gasolina": 6.642,
+            "gasolina_aditivada": 6.668
+          },
+          "minimos": {
+            "diesel_s10": 7.48,
+            "diesel_s500": 7.74,
+            "etanol": 5.09,
+            "gasolina": 6.45,
+            "gasolina_aditivada": 6.56
+          },
+          "nome": "Limoeiro do Norte",
+          "postos": 11
+        },
+        {
+          "contagens": {
+            "diesel_s10": 2,
+            "etanol": 4,
+            "gasolina": 6,
+            "gasolina_aditivada": 4
+          },
+          "id": "quixada-ce",
+          "lat": -4.9668,
+          "lon": -39.01614,
+          "medias": {
+            "diesel_s10": 7.425,
+            "etanol": 4.94,
+            "gasolina": 6.642,
+            "gasolina_aditivada": 6.717
+          },
+          "minimos": {
+            "diesel_s10": 7.17,
+            "etanol": 4.79,
+            "gasolina": 6.54,
+            "gasolina_aditivada": 6.64
+          },
+          "nome": "Quixadá",
+          "postos": 6
+        },
+        {
+          "contagens": {
+            "diesel_s10": 6,
+            "etanol": 6,
+            "gasolina": 8,
+            "gasolina_aditivada": 8
+          },
+          "id": "sobral-ce",
+          "lat": -3.68996,
+          "lon": -40.35112,
+          "medias": {
+            "diesel_s10": 7.505,
+            "etanol": 5.3,
+            "gasolina": 7.013,
+            "gasolina_aditivada": 7.201
+          },
+          "minimos": {
+            "diesel_s10": 7.29,
+            "etanol": 4.99,
+            "gasolina": 6.59,
+            "gasolina_aditivada": 6.69
+          },
+          "nome": "Sobral",
+          "postos": 8
+        }
+      ],
+      "postos": 145,
+      "uf": "CE"
+    }
+  ],
+  "versao": 1
+}
