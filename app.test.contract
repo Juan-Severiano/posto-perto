@@ -1,0 +1,87 @@
+// Dados de exemplo: fixtures/v1 (semana de 29/11 a 05/12/2026, Ceará). O posto mais barato
+// de gasolina a até 10 km do centro de Fortaleza é 08286434000292, a R$ 6,77.
+
+test "sem localização, o app pede a localização ou a cidade"
+  expect tree has "ask-location"
+  expect tree has "open-cities"
+  expect state temLocal == false
+
+test "escolher cidade mostra o posto mais barato em destaque"
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  expect tree has "melhor"
+  expect text "preco-08286434000292" == "R$ 6,77"
+  expect state perto.temMelhor == true
+
+test "trocar o combustível muda a escolha"
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  tap "comb-etanol"
+  expect state combustivel == "etanol"
+
+test "guardar um favorito sobrevive a um relançamento e aparece em Alertas"
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  tap "posto-08286434000292"
+  clock settle
+  tap "favorito"
+  expect state favoritos.0 == "08286434000292"
+  reload
+  expect state favoritos.0 == "08286434000292"
+  tap "tab-alertas"
+  expect tree has "fav-08286434000292"
+
+test "o mapa pede a cidade antes de mostrar os postos"
+  tap "tab-mapa"
+  expect tree has "mapa-cidades"
+  expect tree missing "mapa"
+
+test "depois de escolher a cidade, o mapa aparece"
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  tap "tab-mapa"
+  expect tree has "mapa"
+
+test "ligar o aviso de semana nova guarda a escolha"
+  tap "tab-alertas"
+  tap "al-semana"
+  expect state alertaSemana == true
+  reload
+  expect state alertaSemana == true
+  expect state alertaFavoritos == false
+
+test "passar perto cria a cerca do posto barato e avisa ao entrar" on ios, android
+  prefer permission.geolocation-background granted
+  prefer permission.notifications granted
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  tap "tab-alertas"
+  tap "al-perto"
+  clock +2500
+  clock settle
+  expect state alertaPerto == true
+  tap listed geofences "posto:08286434000292"
+  clock settle
+  expect state.notifications.0.title == "Posto barato aqui perto"
+  expect state.notifications.0.tag == "perto-08286434000292"
+
+test "desligar passar perto tira as cercas" on ios, android
+  prefer permission.geolocation-background granted
+  tap "open-cities"
+  tap "cidade-fortaleza-ce"
+  clock settle
+  tap "tab-alertas"
+  tap "al-perto"
+  clock +2500
+  clock settle
+  expect state.geofences.0.name == "posto:08286434000292"
+  tap "al-perto"
+  clock +2500
+  clock settle
+  expect state alertaPerto == false
+  expect state.geofences == []

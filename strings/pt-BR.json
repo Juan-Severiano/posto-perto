@@ -1,0 +1,6 @@
+{
+  "purpose.locationPurpose": "Para mostrar os postos mais baratos perto de você. A localização não sai do aparelho.",
+  "purpose.backgroundLocationPurpose": "Para avisar quando você passar perto de um posto barato, mesmo com o app fechado. A localização não sai do aparelho.",
+  "purpose.avisosPurpose": "Para avisar quando sair preço bom perto de você, mesmo com o app fechado.",
+  "channel.precos": "Preços perto de você"
+}

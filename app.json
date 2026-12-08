@@ -1,0 +1,60 @@
+{
+  "host": {
+    "web": {},
+    "ios": {
+      "minimumOS": "17.0",
+      "deviceFamily": [
+        "iphone"
+      ]
+    },
+    "android": {
+      "notificationChannels": [
+        {
+          "id": "precos",
+          "name": "channel.precos",
+          "importance": "default"
+        }
+      ]
+    }
+  },
+  "deploy": {
+    "store": {
+      "web": "0",
+      "ios": "0"
+    }
+  },
+  "$schema": ".exact/checkout/scripts/app.schema.json",
+  "name": "Posto Perto",
+  "short_name": "Posto Perto",
+  "id": "com.juansev.postoperto",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "strings": {
+    "base": "pt-BR"
+  },
+  "env": [
+    "DATA_BASE_URL"
+  ],
+  "app": {
+    "id": "com.juansev.postoperto",
+    "name": "Posto Perto"
+  },
+  "packages": {
+    "@exact/maps": {
+      "web": {
+        "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "attribution": "© colaboradores do OpenStreetMap",
+        "maxZoom": 19
+      },
+      "android": {
+        "apiKey": {
+          "env": "EXACT_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    }
+  },
+  "server": {
+    "database": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "posto-perto-app",
+      "dependencies": {
+        "@exact/background": "file:.exact/checkout/packages/background",
+        "@exact/geofencing": "file:.exact/checkout/packages/geofencing",
+        "@exact/geolocation": "file:.exact/checkout/packages/geolocation",
+        "@exact/maps": "file:.exact/checkout/packages/maps",
+        "@exact/notifications": "file:.exact/checkout/packages/notifications",
+      },
+    },
+  },
+  "packages": {
+    "@exact/background": ["@exact/background@file:.exact/checkout/packages/background", {}],
+
+    "@exact/geofencing": ["@exact/geofencing@file:.exact/checkout/packages/geofencing", {}],
+
+    "@exact/geolocation": ["@exact/geolocation@file:.exact/checkout/packages/geolocation", {}],
+
+    "@exact/maps": ["@exact/maps@file:.exact/checkout/packages/maps", {}],
+
+    "@exact/notifications": ["@exact/notifications@file:.exact/checkout/packages/notifications", {}],
+  }
+}

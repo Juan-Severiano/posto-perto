@@ -1,0 +1,14 @@
+/target/
+/dist/
+/dist.*
+/dist-windows/
+/node_modules/
+/app.contract.d.ts
+/.exact/
+/.env.local
+
+# pipeline e build local
+/out/
+/target/
+/tools/pipeline/__pycache__/
+/tools/pipeline/tests/__pycache__/
