@@ -239,6 +239,10 @@ component App
                         text "Usar minha localização"
                       link href=path("cidades") testId="open-cities" min-height="2.75rem" display="flex" align-items="center"
                         text "Escolher cidade"
+                  else if failed(perto)
+                    EmptyState(symbol="symbol:alert", title="Não deu para carregar os preços", message="Confira a conexão e tente de novo.")
+                      button press=recarregar buttonStyle="filled" testId="tentar-de-novo"
+                        text "Tentar de novo"
                   else if not current(perto)
                     progress aria-label="Carregando os preços" testId="carregando"
                   else if perto.total == 0
